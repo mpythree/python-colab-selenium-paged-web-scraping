@@ -6,7 +6,7 @@
 
 ## 📌 Project Overview
 
-This project is an automated web scraper designed to extract book titles, book prices, and stock availability data from [Books to Scrape](https://books.toscrape.com/) Website. The collected data is intended for practicing gathering data from a dummy paged website using Selenium with Python and converting it to a CSV file.
+This project is an automated web scraper designed to extract book titles, book prices, and stock availability data from [Books to Scrape](https://books.toscrape.com/) website. The collected data is intended for practicing gathering data from a dummy paged website using Selenium with Python and converting it to a CSV file.
 
 ### Key Features
 
